@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --scroll: 0;
+}
+
+html{
+scroll-behavior:auto;
+}
+
+
+
+body {
+  background: #000;
+  color: white;
+  overflow-x: hidden;
+}
+
+::selection{
+
+background:white;
+
+color:black;
+
+}
+
+/* ===== VISUAL SYSTEM ===== */
+
+.bg-radial-vignette {
+  background: radial-gradient(
+    circle at center,
+    transparent 0%,
+    rgba(0,0,0,0.6) 60%,
+    rgba(0,0,0,0.95) 100%
+  );
+}
+
+/* grain texture */
+.noise {
+  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+  background-size: 180px;
+}
+
+/* glass system */
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(18px);
+}
+
+.glass-strong {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(30px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
